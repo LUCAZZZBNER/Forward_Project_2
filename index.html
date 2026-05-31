@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" id="metaDesc" />
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-theme="light">
+
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <div class="logo" id="logoContainer"></div>
+            <nav class="main-nav" id="mainNav" aria-label="主导航">
+                <ul class="nav-list" id="navList"></ul>
+            </nav>
+            <div class="header-tools" id="headerTools"></div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="hero" id="heroSection" aria-label="页面简介"></section>
+
+        <section class="card-wall" id="cardWall" aria-label="卡片展示区">
+            </section>
+
+        <section class="about-section" id="about" aria-label="关于项目"></section>
+    </main>
+
+    <footer class="site-footer" id="footer"></footer>
+
+    <button class="back-to-top" id="backToTop"></button>
+
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="卡片详情" hidden>
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose"></button>
+            <img class="modal-img" id="modalImg" src="" alt="" />
+            <div class="modal-body">
+                <span class="card-tag" id="modalTag"></span>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <p class="modal-desc" id="modalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
